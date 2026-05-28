@@ -1,0 +1,2402 @@
+[
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_223><b_198><c_36>, <a_223><b_201><c_101>, <a_223><b_198><c_34>, <a_91><b_96><c_90>, <a_223><b_105><c_129>",
+    "output": "<a_158><b_72><c_151>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_3>\n",
+      "<a_223><b_198><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_30><b_143><c_97>, <a_14><b_75><c_236>, <a_206><b_99><c_1>, <a_180><b_186><c_175>, <a_180><b_112><c_241>, <a_211><b_128><c_169>, <a_228><b_232><c_75>, <a_73><b_8><c_168>, <a_202><b_160><c_211>, <a_236><b_227><c_51>",
+    "output": "<a_244><b_1><c_199>\n",
+    "dedup": false,
+    "predict": [
+      "<a_67><b_56><c_0>\n",
+      "<a_67><b_56><c_2>\n",
+      "<a_67><b_56><c_7>\n",
+      "<a_73><b_56><c_0>\n",
+      "<a_67><b_56><c_49>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_251><b_203><c_234>, <a_17><b_62><c_227>, <a_17><b_62><c_227>, <a_158><b_72><c_4>, <a_23><b_101><c_96>",
+    "output": "<a_158><b_72><c_13>\n",
+    "dedup": false,
+    "predict": [
+      "<a_251><b_198><c_9>\n",
+      "<a_251><b_198><c_114>\n",
+      "<a_251><b_198><c_0>\n",
+      "<a_251><b_198><c_176>\n",
+      "<a_251><b_198><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_108><b_61><c_177>, <a_158><b_138><c_227>, <a_91><b_90><c_0>, <a_223><b_80><c_84>, <a_223><b_59><c_216>, <a_23><b_93><c_170>, <a_223><b_80><c_25>",
+    "output": "<a_197><b_78><c_121>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_3>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_197><b_200><c_115>, <a_108><b_75><c_97>, <a_14><b_249><c_252>, <a_210><b_90><c_53>, <a_173><b_93><c_124>, <a_17><b_234><c_26>, <a_206><b_235><c_138>, <a_108><b_3><c_204>, <a_108><b_1><c_46>",
+    "output": "<a_224><b_61><c_97>\n",
+    "dedup": false,
+    "predict": [
+      "<a_228><b_45><c_0>\n",
+      "<a_228><b_45><c_7>\n",
+      "<a_228><b_45><c_149>\n",
+      "<a_228><b_45><c_137>\n",
+      "<a_173><b_174><c_196>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_180><b_41><c_58>, <a_223><b_198><c_37>",
+    "output": "<a_223><b_198><c_9>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_230>\n",
+      "<a_223><b_198><c_165>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_107><b_35><c_49>, <a_99><b_219><c_2>, <a_79><b_96><c_3>, <a_79><b_96><c_33>, <a_158><b_99><c_184>, <a_150><b_110><c_4>, <a_233><b_129><c_129>, <a_108><b_1><c_3>",
+    "output": "<a_109><b_58><c_144>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_107><b_90><c_68>\n",
+      "<a_228><b_217><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_193><b_157><c_129>, <a_202><b_202><c_98>, <a_67><b_244><c_116>, <a_67><b_150><c_176>, <a_17><b_95><c_144>, <a_159><b_239><c_111>",
+    "output": "<a_150><b_252><c_16>\n",
+    "dedup": false,
+    "predict": [
+      "<a_67><b_56><c_0>\n",
+      "<a_67><b_56><c_9>\n",
+      "<a_67><b_56><c_2>\n",
+      "<a_67><b_56><c_7>\n",
+      "<a_67><b_56><c_31>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_108><b_253><c_213>, <a_108><b_1><c_3>, <a_158><b_255><c_165>, <a_73><b_183><c_171>, <a_71><b_49><c_117>, <a_67><b_199><c_0>, <a_67><b_199><c_0>, <a_224><b_140><c_169>, <a_108><b_17><c_246>, <a_158><b_147><c_66>",
+    "output": "<a_228><b_114><c_97>\n",
+    "dedup": false,
+    "predict": [
+      "<a_67><b_56><c_2>\n",
+      "<a_67><b_56><c_9>\n",
+      "<a_224><b_163><c_205>\n",
+      "<a_224><b_163><c_148>\n",
+      "<a_67><b_56><c_49>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_193><b_7><c_242>, <a_15><b_206><c_230>, <a_15><b_155><c_49>, <a_193><b_58><c_115>, <a_150><b_110><c_152>",
+    "output": "<a_228><b_245><c_1>\n",
+    "dedup": false,
+    "predict": [
+      "<a_193><b_37><c_133>\n",
+      "<a_193><b_5><c_133>\n",
+      "<a_17><b_120><c_2>\n",
+      "<a_193><b_178><c_234>\n",
+      "<a_193><b_5><c_238>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_150><b_61><c_87>, <a_15><b_65><c_246>, <a_44><b_98><c_1>, <a_206><b_0><c_35>",
+    "output": "<a_14><b_11><c_4>\n",
+    "dedup": false,
+    "predict": [
+      "<a_210><b_156><c_39>\n",
+      "<a_210><b_219><c_39>\n",
+      "<a_44><b_9><c_0>\n",
+      "<a_150><b_189><c_9>\n",
+      "<a_150><b_189><c_197>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_94><b_36><c_130>, <a_158><b_165><c_4>, <a_94><b_111><c_153>, <a_202><b_52><c_171>, <a_94><b_163><c_50>",
+    "output": "<a_14><b_97><c_86>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_94><b_35><c_31>\n",
+      "<a_94><b_35><c_88>\n",
+      "<a_94><b_166><c_31>\n",
+      "<a_107><b_93><c_68>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_15><b_118><c_0>, <a_17><b_213><c_223>, <a_211><b_102><c_167>, <a_180><b_11><c_69>",
+    "output": "<a_193><b_58><c_166>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_107><b_90><c_68>\n",
+      "<a_17><b_93><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_17><b_91><c_139>, <a_36><b_8><c_82>, <a_165><b_129><c_126>, <a_68><b_137><c_112>, <a_15><b_159><c_252>",
+    "output": "<a_236><b_233><c_16>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_107><b_90><c_68>\n",
+      "<a_193><b_37><c_133>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_30><b_185><c_9>, <a_158><b_212><c_208>, <a_224><b_218><c_29>, <a_91><b_242><c_202>, <a_91><b_115><c_103>, <a_223><b_20><c_170>, <a_223><b_184><c_15>, <a_159><b_251><c_245>, <a_158><b_6><c_139>, <a_251><b_167><c_213>",
+    "output": "<a_91><b_129><c_159>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_3>\n",
+      "<a_223><b_198><c_230>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_223><b_80><c_3>, <a_223><b_80><c_84>, <a_223><b_80><c_114>, <a_223><b_246><c_0>, <a_223><b_80><c_165>, <a_223><b_80><c_159>, <a_223><b_80><c_158>, <a_223><b_80><c_4>, <a_223><b_80><c_0>, <a_223><b_80><c_19>",
+    "output": "<a_223><b_80><c_140>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_165><b_187><c_171>, <a_180><b_11><c_69>, <a_158><b_245><c_180>",
+    "output": "<a_223><b_193><c_72>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_3>\n",
+      "<a_223><b_198><c_2>\n",
+      "<a_223><b_198><c_230>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_224><b_163><c_205>, <a_202><b_100><c_73>, <a_104><b_238><c_41>, <a_15><b_33><c_142>",
+    "output": "<a_42><b_44><c_150>\n",
+    "dedup": false,
+    "predict": [
+      "<a_224><b_163><c_234>\n",
+      "<a_224><b_163><c_205>\n",
+      "<a_224><b_163><c_2>\n",
+      "<a_193><b_43><c_133>\n",
+      "<a_224><b_163><c_150>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_91><b_102><c_12>, <a_223><b_80><c_3>",
+    "output": "<a_223><b_80><c_159>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_230>\n",
+      "<a_223><b_198><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_193><b_89><c_173>, <a_15><b_118><c_0>, <a_224><b_17><c_207>, <a_193><b_67><c_19>, <a_224><b_125><c_116>, <a_71><b_70><c_16>, <a_108><b_53><c_1>",
+    "output": "<a_68><b_13><c_59>\n",
+    "dedup": false,
+    "predict": [
+      "<a_224><b_163><c_205>\n",
+      "<a_224><b_163><c_234>\n",
+      "<a_224><b_163><c_148>\n",
+      "<a_224><b_163><c_200>\n",
+      "<a_224><b_47><c_234>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_67><b_106><c_113>, <a_108><b_1><c_46>, <a_108><b_140><c_213>",
+    "output": "<a_108><b_58><c_152>\n",
+    "dedup": false,
+    "predict": [
+      "<a_67><b_56><c_0>\n",
+      "<a_67><b_56><c_2>\n",
+      "<a_67><b_56><c_9>\n",
+      "<a_67><b_56><c_7>\n",
+      "<a_67><b_56><c_31>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_71><b_81><c_211>, <a_71><b_225><c_89>, <a_107><b_93><c_0>, <a_107><b_93><c_0>, <a_180><b_128><c_50>",
+    "output": "<a_193><b_215><c_181>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_107><b_90><c_68>\n",
+      "<a_17><b_62><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_104><b_186><c_115>, <a_104><b_186><c_115>, <a_244><b_0><c_22>, <a_68><b_98><c_239>, <a_107><b_93><c_0>",
+    "output": "<a_107><b_93><c_0>\n",
+    "dedup": true,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_107><b_90><c_68>\n",
+      "<a_17><b_62><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_30><b_149><c_236>, <a_30><b_38><c_253>, <a_36><b_186><c_161>, <a_71><b_250><c_211>, <a_68><b_12><c_139>, <a_197><b_91><c_69>, <a_197><b_91><c_69>, <a_159><b_159><c_162>",
+    "output": "<a_79><b_154><c_105>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_107><b_90><c_68>\n",
+      "<a_193><b_43><c_133>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_193><b_113><c_101>, <a_236><b_33><c_2>, <a_73><b_56><c_30>, <a_15><b_103><c_136>, <a_15><b_234><c_196>, <a_159><b_209><c_99>, <a_73><b_224><c_218>, <a_223><b_80><c_114>, <a_158><b_72><c_141>",
+    "output": "<a_223><b_20><c_170>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_251><b_198><c_0>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_223>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_73><b_141><c_0>, <a_73><b_141><c_175>, <a_73><b_183><c_142>",
+    "output": "<a_228><b_113><c_68>\n",
+    "dedup": false,
+    "predict": [
+      "<a_73><b_56><c_0>\n",
+      "<a_73><b_56><c_31>\n",
+      "<a_73><b_56><c_9>\n",
+      "<a_73><b_224><c_20>\n",
+      "<a_73><b_56><c_104>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_24><b_173><c_56>, <a_71><b_242><c_21>, <a_206><b_9><c_216>, <a_71><b_242><c_145>, <a_15><b_234><c_59>, <a_202><b_147><c_0>, <a_193><b_196><c_9>, <a_180><b_218><c_166>",
+    "output": "<a_109><b_173><c_3>\n",
+    "dedup": false,
+    "predict": [
+      "<a_202><b_62><c_182>\n",
+      "<a_202><b_52><c_182>\n",
+      "<a_202><b_52><c_5>\n",
+      "<a_202><b_62><c_78>\n",
+      "<a_202><b_52><c_78>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_17><b_145><c_247>, <a_206><b_193><c_93>, <a_108><b_252><c_66>, <a_150><b_110><c_152>",
+    "output": "<a_24><b_9><c_4>\n",
+    "dedup": false,
+    "predict": [
+      "<a_150><b_189><c_0>\n",
+      "<a_150><b_189><c_9>\n",
+      "<a_44><b_9><c_0>\n",
+      "<a_150><b_189><c_197>\n",
+      "<a_150><b_189><c_144>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_228><b_198><c_249>",
+    "output": "<a_67><b_108><c_20>\n",
+    "dedup": false,
+    "predict": [
+      "<a_228><b_45><c_0>\n",
+      "<a_228><b_45><c_137>\n",
+      "<a_228><b_45><c_7>\n",
+      "<a_228><b_45><c_68>\n",
+      "<a_67><b_56><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_173><b_25><c_194>, <a_197><b_204><c_0>, <a_210><b_12><c_10>",
+    "output": "<a_210><b_12><c_10>\n",
+    "dedup": true,
+    "predict": [
+      "<a_210><b_156><c_39>\n",
+      "<a_210><b_219><c_39>\n",
+      "<a_210><b_156><c_10>\n",
+      "<a_210><b_219><c_0>\n",
+      "<a_210><b_219><c_10>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_158><b_72><c_219>, <a_158><b_72><c_88>, <a_91><b_10><c_71>, <a_223><b_96><c_44>",
+    "output": "<a_223><b_80><c_3>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_3>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_108><b_88><c_113>, <a_197><b_47><c_139>, <a_94><b_35><c_31>, <a_108><b_152><c_2>, <a_197><b_200><c_115>",
+    "output": "<a_180><b_192><c_96>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_107><b_90><c_68>\n",
+      "<a_94><b_221><c_88>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_228><b_158><c_82>, <a_228><b_158><c_11>",
+    "output": "<a_150><b_101><c_162>\n",
+    "dedup": false,
+    "predict": [
+      "<a_228><b_45><c_0>\n",
+      "<a_228><b_45><c_189>\n",
+      "<a_228><b_45><c_137>\n",
+      "<a_228><b_45><c_68>\n",
+      "<a_228><b_45><c_9>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_15><b_151><c_244>, <a_14><b_75><c_236>, <a_44><b_217><c_50>, <a_223><b_198><c_37>",
+    "output": "<a_223><b_198><c_182>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_114>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_202><b_147><c_0>, <a_223><b_184><c_15>, <a_223><b_80><c_114>",
+    "output": "<a_158><b_72><c_191>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_3>\n",
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_165>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_108><b_61><c_177>, <a_158><b_138><c_227>, <a_91><b_90><c_0>, <a_223><b_80><c_84>, <a_223><b_59><c_216>",
+    "output": "<a_23><b_93><c_170>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_3>\n",
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_107><b_93><c_0>, <a_107><b_93><c_0>, <a_107><b_93><c_0>",
+    "output": "<a_197><b_204><c_0>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_107><b_90><c_68>\n",
+      "<a_94><b_35><c_88>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_150><b_50><c_12>, <a_150><b_11><c_9>, <a_104><b_165><c_135>, <a_73><b_249><c_178>, <a_193><b_240><c_215>",
+    "output": "<a_173><b_4><c_19>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_107><b_90><c_68>\n",
+      "<a_94><b_35><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_197><b_233><c_1>, <a_44><b_12><c_201>, <a_107><b_93><c_0>",
+    "output": "<a_107><b_93><c_0>\n",
+    "dedup": true,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_107><b_90><c_68>\n",
+      "<a_44><b_9><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_193><b_113><c_248>, <a_52><b_156><c_106>, <a_71><b_127><c_119>, <a_107><b_93><c_0>, <a_107><b_93><c_0>",
+    "output": "<a_107><b_93><c_0>\n",
+    "dedup": true,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_107><b_90><c_68>\n",
+      "<a_17><b_62><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_79><b_101><c_91>, <a_94><b_163><c_50>, <a_94><b_4><c_164>",
+    "output": "<a_94><b_221><c_88>\n",
+    "dedup": false,
+    "predict": [
+      "<a_94><b_35><c_88>\n",
+      "<a_94><b_195><c_88>\n",
+      "<a_94><b_195><c_0>\n",
+      "<a_94><b_35><c_13>\n",
+      "<a_94><b_35><c_3>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_197><b_120><c_129>, <a_251><b_221><c_14>, <a_165><b_16><c_198>, <a_224><b_253><c_139>, <a_206><b_145><c_160>",
+    "output": "<a_236><b_116><c_203>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_3>\n",
+      "<a_223><b_198><c_2>\n",
+      "<a_17><b_198><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_211><b_102><c_167>, <a_193><b_46><c_186>, <a_228><b_45><c_189>, <a_107><b_90><c_68>, <a_67><b_160><c_1>",
+    "output": "<a_44><b_71><c_57>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_67><b_56><c_0>\n",
+      "<a_67><b_56><c_9>\n",
+      "<a_67><b_56><c_2>\n",
+      "<a_107><b_90><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_44><b_248><c_203>, <a_44><b_248><c_203>",
+    "output": "<a_44><b_248><c_203>\n",
+    "dedup": true,
+    "predict": [
+      "<a_44><b_9><c_0>\n",
+      "<a_44><b_9><c_168>\n",
+      "<a_44><b_9><c_10>\n",
+      "<a_44><b_9><c_32>\n",
+      "<a_44><b_9><c_69>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_251><b_198><c_140>",
+    "output": "<a_251><b_198><c_114>\n",
+    "dedup": false,
+    "predict": [
+      "<a_251><b_198><c_9>\n",
+      "<a_251><b_198><c_114>\n",
+      "<a_251><b_198><c_0>\n",
+      "<a_251><b_198><c_176>\n",
+      "<a_251><b_198><c_109>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_17><b_20><c_23>, <a_87><b_238><c_111>, <a_104><b_186><c_66>, <a_68><b_179><c_229>",
+    "output": "<a_68><b_179><c_229>\n",
+    "dedup": true,
+    "predict": [
+      "<a_17><b_198><c_0>\n",
+      "<a_17><b_93><c_0>\n",
+      "<a_17><b_120><c_0>\n",
+      "<a_17><b_198><c_2>\n",
+      "<a_17><b_198><c_7>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_17><b_180><c_2>, <a_104><b_60><c_152>, <a_99><b_12><c_85>",
+    "output": "<a_108><b_42><c_24>\n",
+    "dedup": false,
+    "predict": [
+      "<a_17><b_198><c_0>\n",
+      "<a_165><b_59><c_69>\n",
+      "<a_17><b_62><c_0>\n",
+      "<a_165><b_107><c_0>\n",
+      "<a_17><b_198><c_227>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_223><b_80><c_165>, <a_223><b_80><c_3>, <a_223><b_80><c_159>",
+    "output": "<a_223><b_80><c_84>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_223><b_80><c_140>, <a_223><b_198><c_173>, <a_99><b_13><c_12>, <a_223><b_132><c_123>, <a_223><b_201><c_101>",
+    "output": "<a_223><b_212><c_84>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_79><b_114><c_225>, <a_17><b_62><c_235>, <a_67><b_167><c_53>, <a_44><b_41><c_214>, <a_44><b_128><c_75>, <a_44><b_46><c_248>",
+    "output": "<a_91><b_212><c_140>\n",
+    "dedup": false,
+    "predict": [
+      "<a_210><b_156><c_39>\n",
+      "<a_44><b_9><c_0>\n",
+      "<a_44><b_9><c_168>\n",
+      "<a_44><b_9><c_39>\n",
+      "<a_44><b_9><c_68>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_14><b_137><c_79>, <a_236><b_3><c_174>, <a_236><b_230><c_205>, <a_228><b_187><c_137>, <a_210><b_171><c_62>, <a_228><b_113><c_68>, <a_94><b_195><c_69>, <a_228><b_158><c_82>, <a_228><b_158><c_11>, <a_107><b_231><c_2>",
+    "output": "<a_67><b_158><c_175>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_228><b_217><c_0>\n",
+      "<a_107><b_90><c_68>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_211><b_181><c_43>, <a_202><b_170><c_89>, <a_202><b_170><c_89>, <a_202><b_215><c_194>, <a_180><b_116><c_95>, <a_67><b_127><c_152>, <a_17><b_80><c_8>",
+    "output": "<a_30><b_60><c_170>\n",
+    "dedup": false,
+    "predict": [
+      "<a_67><b_56><c_0>\n",
+      "<a_67><b_56><c_9>\n",
+      "<a_202><b_62><c_182>\n",
+      "<a_228><b_45><c_0>\n",
+      "<a_202><b_62><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_107><b_35><c_90>, <a_229><b_169><c_172>, <a_17><b_31><c_111>, <a_94><b_227><c_192>, <a_150><b_13><c_90>",
+    "output": "<a_94><b_79><c_222>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_94><b_35><c_31>\n",
+      "<a_94><b_221><c_31>\n",
+      "<a_150><b_189><c_0>\n",
+      "<a_94><b_35><c_88>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_42><b_251><c_218>, <a_42><b_251><c_149>, <a_42><b_251><c_149>, <a_14><b_134><c_141>, <a_14><b_134><c_141>, <a_211><b_100><c_25>, <a_107><b_90><c_68>",
+    "output": "<a_180><b_51><c_185>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_67><b_56><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_67><b_56><c_9>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_24><b_130><c_51>, <a_24><b_130><c_51>, <a_107><b_93><c_0>, <a_251><b_212><c_99>, <a_94><b_242><c_43>, <a_229><b_245><c_222>, <a_173><b_202><c_249>, <a_87><b_47><c_119>",
+    "output": "<a_108><b_1><c_88>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_150><b_189><c_15>\n",
+      "<a_150><b_189><c_9>\n",
+      "<a_150><b_189><c_127>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_223><b_20><c_165>, <a_223><b_80><c_114>",
+    "output": "<a_223><b_29><c_58>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_3>\n",
+      "<a_223><b_198><c_151>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_107><b_183><c_251>, <a_17><b_145><c_208>, <a_193><b_176><c_173>, <a_24><b_20><c_149>",
+    "output": "<a_87><b_0><c_203>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_107><b_90><c_68>\n",
+      "<a_24><b_31><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_104><b_254><c_50>, <a_180><b_221><c_210>",
+    "output": "<a_170><b_228><c_53>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_104><b_186><c_2>\n",
+      "<a_104><b_186><c_66>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_104><b_186><c_66>, <a_193><b_250><c_99>, <a_150><b_9><c_27>, <a_229><b_238><c_126>, <a_211><b_100><c_25>",
+    "output": "<a_193><b_47><c_54>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_107><b_90><c_68>\n",
+      "<a_94><b_221><c_31>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_193><b_97><c_87>, <a_193><b_229><c_181>, <a_87><b_242><c_131>, <a_71><b_2><c_237>",
+    "output": "<a_180><b_11><c_69>\n",
+    "dedup": false,
+    "predict": [
+      "<a_193><b_37><c_133>\n",
+      "<a_193><b_67><c_133>\n",
+      "<a_193><b_67><c_234>\n",
+      "<a_193><b_67><c_150>\n",
+      "<a_193><b_37><c_205>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_228><b_153><c_146>, <a_67><b_181><c_252>, <a_36><b_174><c_193>, <a_202><b_10><c_78>, <a_122><b_225><c_182>, <a_206><b_68><c_58>, <a_224><b_218><c_4>, <a_17><b_14><c_203>, <a_173><b_93><c_124>, <a_202><b_218><c_35>",
+    "output": "<a_68><b_161><c_169>\n",
+    "dedup": false,
+    "predict": [
+      "<a_202><b_198><c_182>\n",
+      "<a_202><b_62><c_182>\n",
+      "<a_202><b_52><c_182>\n",
+      "<a_165><b_59><c_69>\n",
+      "<a_202><b_62><c_5>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_79><b_87><c_179>, <a_73><b_249><c_178>, <a_165><b_107><c_44>, <a_104><b_186><c_66>, <a_223><b_66><c_168>, <a_210><b_192><c_136>, <a_223><b_20><c_165>",
+    "output": "<a_202><b_209><c_236>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_94><b_95><c_39>, <a_14><b_253><c_184>, <a_223><b_80><c_3>",
+    "output": "<a_223><b_198><c_37>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_2>\n",
+      "<a_223><b_198><c_230>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_71><b_119><c_9>, <a_71><b_46><c_148>, <a_67><b_108><c_20>, <a_17><b_118><c_175>, <a_87><b_159><c_106>, <a_87><b_159><c_235>",
+    "output": "<a_223><b_198><c_213>\n",
+    "dedup": false,
+    "predict": [
+      "<a_67><b_56><c_0>\n",
+      "<a_67><b_56><c_2>\n",
+      "<a_67><b_56><c_7>\n",
+      "<a_67><b_56><c_9>\n",
+      "<a_17><b_198><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_228><b_194><c_156>, <a_79><b_152><c_3>, <a_165><b_247><c_68>, <a_165><b_52><c_191>, <a_165><b_247><c_68>",
+    "output": "<a_202><b_161><c_182>\n",
+    "dedup": false,
+    "predict": [
+      "<a_165><b_59><c_69>\n",
+      "<a_165><b_107><c_20>\n",
+      "<a_165><b_107><c_28>\n",
+      "<a_165><b_107><c_0>\n",
+      "<a_165><b_59><c_4>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_42><b_117><c_237>, <a_104><b_196><c_96>, <a_42><b_226><c_185>, <a_193><b_33><c_227>, <a_224><b_238><c_205>, <a_224><b_163><c_173>, <a_173><b_93><c_124>, <a_42><b_102><c_46>, <a_197><b_204><c_0>, <a_224><b_248><c_0>",
+    "output": "<a_193><b_5><c_255>\n",
+    "dedup": false,
+    "predict": [
+      "<a_224><b_163><c_234>\n",
+      "<a_224><b_163><c_148>\n",
+      "<a_224><b_163><c_150>\n",
+      "<a_224><b_47><c_148>\n",
+      "<a_224><b_47><c_205>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_180><b_7><c_118>, <a_24><b_29><c_6>, <a_42><b_244><c_17>, <a_108><b_158><c_154>, <a_79><b_32><c_224>",
+    "output": "<a_107><b_90><c_68>\n",
+    "dedup": false,
+    "predict": [
+      "<a_228><b_187><c_0>\n",
+      "<a_228><b_45><c_189>\n",
+      "<a_228><b_45><c_9>\n",
+      "<a_244><b_59><c_28>\n",
+      "<a_244><b_59><c_20>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_87><b_190><c_53>",
+    "output": "<a_23><b_231><c_219>\n",
+    "dedup": false,
+    "predict": [
+      "<a_87><b_82><c_0>\n",
+      "<a_87><b_242><c_184>\n",
+      "<a_87><b_242><c_39>\n",
+      "<a_87><b_37><c_190>\n",
+      "<a_87><b_44><c_184>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_107><b_73><c_114>, <a_108><b_92><c_231>, <a_202><b_10><c_78>, <a_210><b_156><c_39>, <a_210><b_156><c_39>, <a_202><b_232><c_168>, <a_210><b_156><c_215>, <a_108><b_1><c_65>",
+    "output": "<a_108><b_1><c_154>\n",
+    "dedup": false,
+    "predict": [
+      "<a_210><b_156><c_39>\n",
+      "<a_210><b_219><c_39>\n",
+      "<a_210><b_156><c_0>\n",
+      "<a_202><b_62><c_182>\n",
+      "<a_210><b_219><c_10>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_94><b_166><c_155>, <a_202><b_62><c_182>, <a_202><b_62><c_182>, <a_107><b_93><c_0>, <a_107><b_93><c_0>",
+    "output": "<a_107><b_93><c_0>\n",
+    "dedup": true,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_107><b_90><c_68>\n",
+      "<a_165><b_59><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_87><b_242><c_12>, <a_67><b_156><c_55>, <a_17><b_187><c_1>, <a_197><b_204><c_0>, <a_173><b_201><c_145>, <a_107><b_93><c_0>",
+    "output": "<a_107><b_93><c_0>\n",
+    "dedup": true,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_107><b_90><c_68>\n",
+      "<a_228><b_45><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_236><b_230><c_205>, <a_228><b_187><c_137>, <a_210><b_171><c_62>, <a_228><b_113><c_68>, <a_94><b_195><c_69>, <a_228><b_158><c_82>, <a_228><b_158><c_11>, <a_107><b_231><c_2>, <a_67><b_158><c_175>, <a_150><b_101><c_162>",
+    "output": "<a_150><b_107><c_248>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_67><b_56><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_67><b_56><c_9>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_193><b_5><c_255>, <a_104><b_69><c_10>, <a_206><b_120><c_196>, <a_224><b_63><c_1>",
+    "output": "<a_197><b_204><c_0>\n",
+    "dedup": false,
+    "predict": [
+      "<a_193><b_37><c_234>\n",
+      "<a_193><b_67><c_133>\n",
+      "<a_224><b_163><c_148>\n",
+      "<a_193><b_33><c_2>\n",
+      "<a_224><b_163><c_250>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_71><b_119><c_163>, <a_71><b_119><c_163>, <a_17><b_118><c_175>, <a_228><b_113><c_68>",
+    "output": "<a_224><b_209><c_0>\n",
+    "dedup": false,
+    "predict": [
+      "<a_17><b_198><c_0>\n",
+      "<a_17><b_120><c_0>\n",
+      "<a_17><b_120><c_2>\n",
+      "<a_17><b_198><c_2>\n",
+      "<a_71><b_244><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_159><b_203><c_41>, <a_71><b_67><c_24>, <a_202><b_147><c_0>, <a_68><b_126><c_96>",
+    "output": "<a_210><b_219><c_63>\n",
+    "dedup": false,
+    "predict": [
+      "<a_202><b_62><c_182>\n",
+      "<a_202><b_198><c_218>\n",
+      "<a_202><b_198><c_236>\n",
+      "<a_202><b_62><c_5>\n",
+      "<a_202><b_198><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_107><b_60><c_41>, <a_244><b_249><c_201>, <a_173><b_11><c_28>, <a_251><b_54><c_150>, <a_79><b_24><c_40>, <a_17><b_145><c_208>, <a_170><b_10><c_12>, <a_108><b_114><c_7>, <a_108><b_93><c_232>, <a_71><b_242><c_21>",
+    "output": "<a_193><b_203><c_191>\n",
+    "dedup": false,
+    "predict": [
+      "<a_228><b_45><c_0>\n",
+      "<a_224><b_146><c_234>\n",
+      "<a_224><b_146><c_148>\n",
+      "<a_108><b_1><c_2>\n",
+      "<a_224><b_146><c_173>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_87><b_249><c_104>, <a_87><b_222><c_159>, <a_193><b_5><c_106>, <a_193><b_5><c_106>, <a_193><b_178><c_176>",
+    "output": "<a_104><b_251><c_25>\n",
+    "dedup": false,
+    "predict": [
+      "<a_193><b_196><c_234>\n",
+      "<a_193><b_33><c_2>\n",
+      "<a_193><b_5><c_2>\n",
+      "<a_193><b_43><c_200>\n",
+      "<a_193><b_33><c_238>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_165><b_210><c_108>, <a_158><b_72><c_141>",
+    "output": "<a_91><b_115><c_103>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_230>\n",
+      "<a_223><b_198><c_223>\n",
+      "<a_223><b_198><c_114>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_15><b_9><c_191>, <a_87><b_37><c_0>, <a_17><b_217><c_0>, <a_17><b_217><c_0>",
+    "output": "<a_15><b_105><c_128>\n",
+    "dedup": false,
+    "predict": [
+      "<a_251><b_198><c_9>\n",
+      "<a_251><b_198><c_114>\n",
+      "<a_251><b_198><c_176>\n",
+      "<a_251><b_198><c_0>\n",
+      "<a_251><b_198><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_44><b_71><c_57>, <a_223><b_187><c_125>, <a_104><b_60><c_152>",
+    "output": "<a_223><b_187><c_18>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_3>\n",
+      "<a_223><b_198><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_223><b_80><c_165>, <a_223><b_80><c_3>, <a_158><b_200><c_184>, <a_165><b_107><c_28>, <a_236><b_106><c_196>",
+    "output": "<a_158><b_217><c_8>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_2>\n",
+      "<a_223><b_198><c_114>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_109><b_58><c_144>, <a_109><b_58><c_144>, <a_107><b_93><c_0>",
+    "output": "<a_107><b_93><c_0>\n",
+    "dedup": true,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_107><b_90><c_68>\n",
+      "<a_24><b_90><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_104><b_186><c_66>, <a_71><b_51><c_181>, <a_233><b_239><c_74>, <a_224><b_88><c_0>, <a_224><b_88><c_115>",
+    "output": "<a_229><b_100><c_222>\n",
+    "dedup": false,
+    "predict": [
+      "<a_224><b_163><c_205>\n",
+      "<a_224><b_163><c_234>\n",
+      "<a_224><b_163><c_148>\n",
+      "<a_224><b_163><c_250>\n",
+      "<a_224><b_163><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_224><b_81><c_234>, <a_87><b_190><c_53>, <a_24><b_249><c_10>, <a_165><b_149><c_0>, <a_79><b_61><c_251>, <a_210><b_12><c_10>, <a_210><b_12><c_10>, <a_66><b_233><c_254>, <a_224><b_114><c_148>, <a_23><b_86><c_28>",
+    "output": "<a_210><b_12><c_136>\n",
+    "dedup": false,
+    "predict": [
+      "<a_210><b_156><c_39>\n",
+      "<a_210><b_219><c_39>\n",
+      "<a_67><b_56><c_0>\n",
+      "<a_67><b_56><c_2>\n",
+      "<a_67><b_56><c_9>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_202><b_46><c_193>, <a_44><b_201><c_186>, <a_44><b_201><c_160>, <a_210><b_74><c_85>, <a_202><b_2><c_68>, <a_251><b_53><c_151>",
+    "output": "<a_244><b_224><c_182>\n",
+    "dedup": false,
+    "predict": [
+      "<a_210><b_156><c_39>\n",
+      "<a_202><b_198><c_182>\n",
+      "<a_202><b_198><c_0>\n",
+      "<a_210><b_219><c_39>\n",
+      "<a_202><b_198><c_236>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_202><b_202><c_29>, <a_67><b_107><c_117>, <a_180><b_51><c_46>, <a_17><b_129><c_91>, <a_79><b_179><c_161>, <a_73><b_231><c_56>, <a_73><b_110><c_3>, <a_251><b_228><c_9>, <a_229><b_238><c_126>, <a_44><b_217><c_50>",
+    "output": "<a_17><b_120><c_201>\n",
+    "dedup": false,
+    "predict": [
+      "<a_67><b_56><c_0>\n",
+      "<a_67><b_56><c_2>\n",
+      "<a_67><b_56><c_7>\n",
+      "<a_17><b_93><c_0>\n",
+      "<a_67><b_56><c_9>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_197><b_35><c_191>, <a_67><b_6><c_165>, <a_17><b_31><c_8>, <a_165><b_247><c_68>, <a_108><b_1><c_76>, <a_108><b_133><c_0>",
+    "output": "<a_244><b_93><c_147>\n",
+    "dedup": false,
+    "predict": [
+      "<a_228><b_45><c_189>\n",
+      "<a_228><b_187><c_0>\n",
+      "<a_228><b_45><c_7>\n",
+      "<a_224><b_163><c_250>\n",
+      "<a_228><b_45><c_9>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_68><b_126><c_96>, <a_68><b_107><c_116>, <a_68><b_107><c_116>, <a_94><b_173><c_115>, <a_94><b_122><c_197>, <a_94><b_173><c_215>, <a_94><b_35><c_31>",
+    "output": "<a_24><b_132><c_34>\n",
+    "dedup": false,
+    "predict": [
+      "<a_94><b_221><c_31>\n",
+      "<a_94><b_221><c_129>\n",
+      "<a_94><b_195><c_239>\n",
+      "<a_94><b_234><c_31>\n",
+      "<a_94><b_35><c_36>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_17><b_80><c_8>, <a_36><b_186><c_161>, <a_15><b_97><c_149>, <a_223><b_198><c_214>",
+    "output": "<a_223><b_198><c_182>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_3>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_230>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_158><b_217><c_8>, <a_91><b_79><c_66>, <a_91><b_246><c_202>, <a_79><b_182><c_24>",
+    "output": "<a_223><b_198><c_182>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_3>\n",
+      "<a_223><b_198><c_151>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_197><b_165><c_141>, <a_15><b_155><c_49>, <a_17><b_255><c_187>, <a_30><b_191><c_20>, <a_150><b_182><c_50>, <a_23><b_86><c_28>",
+    "output": "<a_202><b_52><c_21>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_107><b_90><c_68>\n",
+      "<a_228><b_45><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_223><b_80><c_0>, <a_223><b_80><c_3>",
+    "output": "<a_223><b_80><c_101>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_165>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_228><b_127><c_107>, <a_71><b_242><c_145>, <a_15><b_234><c_59>, <a_211><b_236><c_65>, <a_44><b_98><c_1>, <a_193><b_240><c_7>, <a_17><b_0><c_125>, <a_108><b_222><c_170>, <a_173><b_25><c_194>, <a_108><b_244><c_167>",
+    "output": "<a_180><b_183><c_220>\n",
+    "dedup": false,
+    "predict": [
+      "<a_224><b_163><c_205>\n",
+      "<a_224><b_163><c_148>\n",
+      "<a_108><b_1><c_41>\n",
+      "<a_224><b_146><c_250>\n",
+      "<a_224><b_163><c_150>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_211><b_100><c_25>, <a_206><b_99><c_1>, <a_15><b_151><c_244>, <a_14><b_75><c_236>, <a_202><b_162><c_47>",
+    "output": "<a_210><b_105><c_213>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_202><b_198><c_182>\n",
+      "<a_202><b_198><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_202><b_198><c_5>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_229><b_115><c_130>, <a_229><b_115><c_130>, <a_173><b_197><c_47>, <a_17><b_20><c_23>, <a_104><b_186><c_66>, <a_202><b_161><c_182>",
+    "output": "<a_14><b_233><c_185>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_202><b_198><c_182>\n",
+      "<a_202><b_198><c_0>\n",
+      "<a_165><b_59><c_28>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_87><b_37><c_190>, <a_52><b_129><c_68>, <a_71><b_106><c_170>, <a_210><b_12><c_158>, <a_223><b_27><c_220>",
+    "output": "<a_244><b_21><c_84>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_3>\n",
+      "<a_223><b_198><c_2>\n",
+      "<a_223><b_198><c_230>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_165><b_71><c_28>, <a_180><b_221><c_238>, <a_180><b_221><c_210>, <a_42><b_90><c_231>, <a_104><b_185><c_92>",
+    "output": "<a_17><b_75><c_7>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_180><b_186><c_166>\n",
+      "<a_180><b_186><c_96>\n",
+      "<a_180><b_186><c_156>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_94><b_166><c_170>, <a_229><b_166><c_248>, <a_94><b_211><c_155>, <a_107><b_90><c_68>, <a_15><b_65><c_246>, <a_24><b_132><c_34>",
+    "output": "<a_107><b_111><c_248>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_94><b_35><c_31>\n",
+      "<a_94><b_35><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_91><b_195><c_227>",
+    "output": "<a_159><b_19><c_56>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_3>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_202><b_10><c_240>, <a_165><b_59><c_69>, <a_173><b_187><c_145>, <a_15><b_65><c_246>, <a_108><b_28><c_178>, <a_233><b_203><c_160>",
+    "output": "<a_193><b_178><c_200>\n",
+    "dedup": false,
+    "predict": [
+      "<a_202><b_198><c_0>\n",
+      "<a_202><b_62><c_182>\n",
+      "<a_202><b_198><c_9>\n",
+      "<a_202><b_62><c_0>\n",
+      "<a_202><b_198><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_197><b_62><c_112>",
+    "output": "<a_223><b_144><c_17>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_176>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_206><b_209><c_144>, <a_158><b_72><c_232>",
+    "output": "<a_158><b_72><c_170>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_3>\n",
+      "<a_107><b_93><c_68>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_223><b_96><c_193>",
+    "output": "<a_99><b_230><c_9>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_3>\n",
+      "<a_223><b_198><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_223><b_80><c_84>, <a_223><b_80><c_91>, <a_223><b_80><c_114>, <a_223><b_80><c_128>, <a_223><b_29><c_180>",
+    "output": "<a_210><b_219><c_140>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_3>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_165><b_59><c_69>, <a_193><b_97><c_87>, <a_79><b_114><c_225>, <a_17><b_62><c_235>, <a_210><b_219><c_140>, <a_210><b_54><c_219>, <a_170><b_10><c_12>, <a_108><b_178><c_177>, <a_108><b_117><c_36>",
+    "output": "<a_228><b_194><c_217>\n",
+    "dedup": false,
+    "predict": [
+      "<a_210><b_156><c_39>\n",
+      "<a_210><b_219><c_39>\n",
+      "<a_210><b_156><c_0>\n",
+      "<a_210><b_219><c_0>\n",
+      "<a_228><b_45><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_202><b_100><c_73>, <a_66><b_92><c_236>, <a_244><b_4><c_183>, <a_202><b_52><c_122>, <a_17><b_165><c_66>",
+    "output": "<a_244><b_52><c_0>\n",
+    "dedup": false,
+    "predict": [
+      "<a_202><b_198><c_0>\n",
+      "<a_202><b_62><c_182>\n",
+      "<a_202><b_198><c_218>\n",
+      "<a_202><b_198><c_3>\n",
+      "<a_202><b_198><c_10>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_87><b_242><c_131>, <a_104><b_186><c_66>, <a_193><b_69><c_243>, <a_107><b_93><c_0>",
+    "output": "<a_104><b_251><c_25>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_107><b_90><c_68>\n",
+      "<a_17><b_198><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_223><b_198><c_36>, <a_158><b_66><c_0>, <a_223><b_91><c_95>, <a_223><b_198><c_37>, <a_158><b_72><c_220>, <a_73><b_141><c_2>, <a_224><b_209><c_1>, <a_223><b_80><c_25>, <a_91><b_115><c_103>",
+    "output": "<a_91><b_234><c_225>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_3>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_251><b_199><c_249>, <a_251><b_199><c_249>, <a_15><b_155><c_49>, <a_99><b_219><c_2>, <a_150><b_9><c_146>, <a_87><b_74><c_149>, <a_165><b_15><c_16>",
+    "output": "<a_173><b_194><c_4>\n",
+    "dedup": false,
+    "predict": [
+      "<a_251><b_198><c_9>\n",
+      "<a_251><b_198><c_114>\n",
+      "<a_251><b_198><c_39>\n",
+      "<a_251><b_198><c_188>\n",
+      "<a_251><b_198><c_132>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_79><b_24><c_40>, <a_42><b_124><c_7>, <a_42><b_143><c_169>",
+    "output": "<a_42><b_97><c_72>\n",
+    "dedup": false,
+    "predict": [
+      "<a_202><b_198><c_182>\n",
+      "<a_165><b_59><c_28>\n",
+      "<a_165><b_59><c_0>\n",
+      "<a_165><b_59><c_4>\n",
+      "<a_165><b_59><c_142>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_79><b_21><c_100>, <a_73><b_164><c_161>, <a_73><b_168><c_236>, <a_223><b_80><c_3>",
+    "output": "<a_224><b_228><c_136>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_165>\n",
+      "<a_223><b_198><c_114>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_17><b_33><c_172>, <a_79><b_24><c_40>, <a_211><b_100><c_25>, <a_104><b_186><c_66>, <a_42><b_110><c_12>, <a_42><b_110><c_0>",
+    "output": "<a_224><b_63><c_1>\n",
+    "dedup": false,
+    "predict": [
+      "<a_67><b_56><c_0>\n",
+      "<a_67><b_56><c_9>\n",
+      "<a_17><b_198><c_0>\n",
+      "<a_67><b_56><c_49>\n",
+      "<a_67><b_56><c_1>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_202><b_147><c_0>, <a_165><b_247><c_68>, <a_79><b_232><c_126>",
+    "output": "<a_224><b_1><c_221>\n",
+    "dedup": false,
+    "predict": [
+      "<a_202><b_198><c_182>\n",
+      "<a_202><b_62><c_182>\n",
+      "<a_202><b_198><c_5>\n",
+      "<a_202><b_198><c_0>\n",
+      "<a_202><b_198><c_236>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_73><b_223><c_251>, <a_236><b_83><c_26>, <a_79><b_24><c_40>, <a_251><b_161><c_176>, <a_224><b_65><c_7>",
+    "output": "<a_210><b_239><c_121>\n",
+    "dedup": false,
+    "predict": [
+      "<a_251><b_198><c_9>\n",
+      "<a_251><b_198><c_114>\n",
+      "<a_251><b_198><c_0>\n",
+      "<a_251><b_198><c_176>\n",
+      "<a_67><b_56><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_150><b_188><c_0>, <a_211><b_100><c_25>",
+    "output": "<a_68><b_192><c_222>\n",
+    "dedup": false,
+    "predict": [
+      "<a_150><b_189><c_0>\n",
+      "<a_150><b_189><c_15>\n",
+      "<a_150><b_189><c_127>\n",
+      "<a_150><b_189><c_144>\n",
+      "<a_150><b_50><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_87><b_132><c_204>, <a_244><b_112><c_252>, <a_165><b_159><c_154>, <a_44><b_71><c_57>",
+    "output": "<a_224><b_17><c_207>\n",
+    "dedup": false,
+    "predict": [
+      "<a_210><b_156><c_39>\n",
+      "<a_44><b_9><c_0>\n",
+      "<a_165><b_59><c_69>\n",
+      "<a_165><b_107><c_69>\n",
+      "<a_165><b_59><c_28>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_79><b_152><c_3>, <a_79><b_114><c_225>, <a_17><b_62><c_235>, <a_223><b_80><c_140>",
+    "output": "<a_91><b_54><c_58>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_228><b_158><c_82>, <a_228><b_158><c_11>, <a_14><b_233><c_185>",
+    "output": "<a_14><b_233><c_0>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_228><b_45><c_0>\n",
+      "<a_228><b_187><c_0>\n",
+      "<a_228><b_45><c_7>\n",
+      "<a_67><b_56><c_9>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_158><b_138><c_227>, <a_107><b_93><c_0>, <a_107><b_93><c_0>, <a_107><b_93><c_0>, <a_23><b_192><c_221>, <a_91><b_193><c_161>, <a_23><b_93><c_2>, <a_159><b_179><c_39>, <a_173><b_112><c_33>",
+    "output": "<a_228><b_172><c_149>\n",
+    "dedup": false,
+    "predict": [
+      "<a_158><b_72><c_0>\n",
+      "<a_17><b_120><c_0>\n",
+      "<a_158><b_72><c_151>\n",
+      "<a_158><b_72><c_176>\n",
+      "<a_17><b_120><c_1>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_30><b_108><c_195>, <a_158><b_72><c_191>, <a_158><b_72><c_141>, <a_158><b_72><c_219>, <a_158><b_72><c_70>, <a_17><b_235><c_225>",
+    "output": "<a_23><b_192><c_221>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_3>\n",
+      "<a_223><b_198><c_2>\n",
+      "<a_223><b_198><c_230>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_165><b_59><c_20>, <a_202><b_10><c_132>, <a_173><b_194><c_4>, <a_67><b_142><c_149>",
+    "output": "<a_202><b_198><c_80>\n",
+    "dedup": false,
+    "predict": [
+      "<a_67><b_56><c_0>\n",
+      "<a_67><b_56><c_2>\n",
+      "<a_202><b_198><c_218>\n",
+      "<a_165><b_107><c_28>\n",
+      "<a_67><b_56><c_7>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_104><b_186><c_66>, <a_71><b_51><c_181>, <a_233><b_239><c_74>",
+    "output": "<a_224><b_88><c_0>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_107><b_90><c_68>\n",
+      "<a_17><b_120><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_202><b_205><c_240>, <a_24><b_99><c_18>, <a_210><b_59><c_218>, <a_173><b_94><c_213>, <a_173><b_128><c_25>, <a_159><b_169><c_154>, <a_24><b_127><c_233>, <a_87><b_176><c_34>, <a_223><b_27><c_220>",
+    "output": "<a_104><b_85><c_106>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_3>\n",
+      "<a_223><b_198><c_2>\n",
+      "<a_223><b_198><c_165>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_223><b_80><c_84>, <a_223><b_80><c_91>, <a_223><b_80><c_114>, <a_223><b_80><c_128>",
+    "output": "<a_223><b_29><c_180>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_42><b_143><c_169>, <a_79><b_21><c_100>, <a_73><b_110><c_3>, <a_73><b_197><c_153>",
+    "output": "<a_158><b_206><c_66>\n",
+    "dedup": false,
+    "predict": [
+      "<a_67><b_56><c_0>\n",
+      "<a_67><b_56><c_9>\n",
+      "<a_67><b_56><c_2>\n",
+      "<a_67><b_56><c_7>\n",
+      "<a_73><b_56><c_31>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_15><b_135><c_68>, <a_15><b_135><c_68>, <a_150><b_137><c_127>, <a_68><b_71><c_239>",
+    "output": "<a_193><b_240><c_215>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_210><b_156><c_39>\n",
+      "<a_44><b_9><c_0>\n",
+      "<a_210><b_156><c_10>\n",
+      "<a_107><b_93><c_68>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_104><b_186><c_66>, <a_107><b_93><c_0>",
+    "output": "<a_107><b_93><c_0>\n",
+    "dedup": true,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_107><b_90><c_68>\n",
+      "<a_104><b_196><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_94><b_144><c_130>, <a_107><b_90><c_68>, <a_223><b_198><c_37>, <a_223><b_198><c_9>, <a_223><b_198><c_230>",
+    "output": "<a_223><b_80><c_3>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_2>\n",
+      "<a_223><b_198><c_114>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_202><b_46><c_193>, <a_153><b_68><c_107>, <a_251><b_212><c_39>, <a_251><b_212><c_39>",
+    "output": "<a_224><b_140><c_177>\n",
+    "dedup": false,
+    "predict": [
+      "<a_251><b_198><c_9>\n",
+      "<a_202><b_198><c_0>\n",
+      "<a_251><b_198><c_0>\n",
+      "<a_202><b_198><c_218>\n",
+      "<a_202><b_198><c_3>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_150><b_182><c_50>, <a_15><b_238><c_102>, <a_193><b_113><c_248>, <a_193><b_37><c_133>, <a_193><b_37><c_133>, <a_193><b_97><c_87>, <a_202><b_218><c_58>, <a_36><b_111><c_68>",
+    "output": "<a_244><b_18><c_5>\n",
+    "dedup": false,
+    "predict": [
+      "<a_193><b_43><c_234>\n",
+      "<a_193><b_37><c_133>\n",
+      "<a_193><b_43><c_133>\n",
+      "<a_202><b_52><c_236>\n",
+      "<a_193><b_43><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_14><b_216><c_46>, <a_150><b_81><c_248>, <a_150><b_48><c_173>",
+    "output": "<a_150><b_50><c_12>\n",
+    "dedup": false,
+    "predict": [
+      "<a_150><b_189><c_197>\n",
+      "<a_150><b_189><c_39>\n",
+      "<a_150><b_189><c_2>\n",
+      "<a_150><b_189><c_127>\n",
+      "<a_150><b_50><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_210><b_219><c_140>, <a_210><b_219><c_10>, <a_210><b_219><c_1>",
+    "output": "<a_202><b_198><c_10>\n",
+    "dedup": false,
+    "predict": [
+      "<a_210><b_156><c_39>\n",
+      "<a_210><b_219><c_39>\n",
+      "<a_210><b_156><c_0>\n",
+      "<a_210><b_219><c_0>\n",
+      "<a_87><b_44><c_39>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_223><b_198><c_6>, <a_223><b_198><c_230>, <a_23><b_192><c_221>, <a_223><b_198><c_100>, <a_91><b_162><c_93>",
+    "output": "<a_223><b_126><c_0>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_3>\n",
+      "<a_223><b_198><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_206><b_120><c_196>, <a_224><b_104><c_43>, <a_24><b_53><c_138>",
+    "output": "<a_107><b_93><c_0>\n",
+    "dedup": false,
+    "predict": [
+      "<a_210><b_156><c_39>\n",
+      "<a_210><b_156><c_0>\n",
+      "<a_17><b_198><c_0>\n",
+      "<a_17><b_198><c_2>\n",
+      "<a_17><b_198><c_9>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_202><b_52><c_171>, <a_165><b_52><c_74>, <a_202><b_218><c_58>, <a_210><b_201><c_191>",
+    "output": "<a_202><b_160><c_184>\n",
+    "dedup": false,
+    "predict": [
+      "<a_202><b_198><c_182>\n",
+      "<a_202><b_198><c_218>\n",
+      "<a_202><b_198><c_236>\n",
+      "<a_202><b_198><c_5>\n",
+      "<a_202><b_198><c_78>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_223><b_197><c_42>, <a_158><b_72><c_191>, <a_158><b_72><c_141>, <a_158><b_72><c_232>, <a_158><b_72><c_219>, <a_158><b_72><c_76>, <a_158><b_72><c_125>, <a_158><b_72><c_88>, <a_158><b_72><c_70>, <a_228><b_172><c_149>",
+    "output": "<a_223><b_198><c_34>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_3>\n",
+      "<a_223><b_198><c_230>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_197><b_165><c_3>, <a_233><b_155><c_63>, <a_233><b_155><c_63>, <a_210><b_231><c_0>",
+    "output": "<a_210><b_231><c_0>\n",
+    "dedup": true,
+    "predict": [
+      "<a_210><b_156><c_39>\n",
+      "<a_107><b_93><c_0>\n",
+      "<a_210><b_219><c_39>\n",
+      "<a_210><b_156><c_10>\n",
+      "<a_202><b_62><c_182>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_197><b_171><c_190>, <a_197><b_171><c_190>, <a_87><b_245><c_245>, <a_229><b_100><c_222>",
+    "output": "<a_236><b_197><c_175>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_107><b_90><c_68>\n",
+      "<a_94><b_221><c_31>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_158><b_72><c_141>, <a_223><b_206><c_229>, <a_223><b_198><c_24>, <a_223><b_212><c_0>, <a_159><b_19><c_56>, <a_223><b_20><c_233>, <a_223><b_198><c_182>, <a_223><b_80><c_159>, <a_223><b_160><c_251>",
+    "output": "<a_91><b_105><c_64>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_3>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_87><b_74><c_253>, <a_71><b_164><c_69>, <a_224><b_211><c_7>, <a_68><b_29><c_75>, <a_197><b_91><c_69>",
+    "output": "<a_197><b_91><c_69>\n",
+    "dedup": true,
+    "predict": [
+      "<a_224><b_163><c_205>\n",
+      "<a_224><b_163><c_234>\n",
+      "<a_224><b_163><c_200>\n",
+      "<a_224><b_163><c_2>\n",
+      "<a_224><b_163><c_250>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_71><b_201><c_34>",
+    "output": "<a_42><b_112><c_143>\n",
+    "dedup": false,
+    "predict": [
+      "<a_71><b_244><c_150>\n",
+      "<a_71><b_244><c_239>\n",
+      "<a_71><b_244><c_0>\n",
+      "<a_71><b_244><c_200>\n",
+      "<a_71><b_244><c_7>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_159><b_63><c_34>, <a_87><b_44><c_137>, <a_87><b_161><c_57>, <a_44><b_236><c_218>, <a_108><b_88><c_113>, <a_150><b_130><c_0>, <a_228><b_158><c_82>, <a_228><b_158><c_11>, <a_165><b_247><c_68>, <a_150><b_61><c_87>",
+    "output": "<a_210><b_231><c_0>\n",
+    "dedup": false,
+    "predict": [
+      "<a_150><b_189><c_9>\n",
+      "<a_150><b_189><c_127>\n",
+      "<a_228><b_45><c_9>\n",
+      "<a_150><b_189><c_2>\n",
+      "<a_228><b_45><c_137>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_107><b_101><c_175>, <a_224><b_163><c_173>, <a_224><b_163><c_184>, <a_17><b_0><c_125>",
+    "output": "<a_87><b_13><c_190>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_107><b_90><c_68>\n",
+      "<a_224><b_163><c_205>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_107><b_93><c_0>, <a_107><b_93><c_0>, <a_107><b_93><c_0>, <a_159><b_33><c_241>",
+    "output": "<a_165><b_219><c_10>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_107><b_90><c_68>\n",
+      "<a_17><b_93><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_36><b_174><c_204>, <a_202><b_227><c_88>",
+    "output": "<a_71><b_228><c_31>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_202><b_62><c_182>\n",
+      "<a_202><b_52><c_182>\n",
+      "<a_202><b_62><c_218>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_107><b_93><c_0>",
+    "output": "<a_107><b_93><c_0>\n",
+    "dedup": true,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_107><b_90><c_68>\n",
+      "<a_94><b_35><c_31>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_165><b_107><c_44>, <a_202><b_160><c_244>, <a_202><b_160><c_244>, <a_202><b_249><c_24>, <a_202><b_160><c_168>, <a_67><b_23><c_0>, <a_224><b_222><c_73>",
+    "output": "<a_107><b_90><c_68>\n",
+    "dedup": false,
+    "predict": [
+      "<a_202><b_198><c_182>\n",
+      "<a_202><b_62><c_182>\n",
+      "<a_202><b_52><c_182>\n",
+      "<a_67><b_56><c_0>\n",
+      "<a_202><b_52><c_78>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_165><b_210><c_108>",
+    "output": "<a_158><b_72><c_141>\n",
+    "dedup": false,
+    "predict": [
+      "<a_165><b_59><c_0>\n",
+      "<a_165><b_59><c_28>\n",
+      "<a_165><b_107><c_0>\n",
+      "<a_165><b_107><c_28>\n",
+      "<a_165><b_59><c_142>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_165><b_107><c_20>, <a_94><b_234><c_235>, <a_94><b_36><c_130>, <a_94><b_83><c_13>, <a_165><b_244><c_81>",
+    "output": "<a_87><b_47><c_119>\n",
+    "dedup": false,
+    "predict": [
+      "<a_94><b_35><c_31>\n",
+      "<a_94><b_35><c_88>\n",
+      "<a_94><b_35><c_0>\n",
+      "<a_94><b_166><c_31>\n",
+      "<a_94><b_195><c_31>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_223><b_20><c_170>, <a_91><b_242><c_223>, <a_159><b_19><c_56>, <a_223><b_72><c_114>, <a_223><b_201><c_2>, <a_158><b_206><c_3>, <a_158><b_206><c_184>, <a_158><b_206><c_9>, <a_158><b_206><c_0>, <a_159><b_179><c_39>",
+    "output": "<a_158><b_232><c_28>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_230>\n",
+      "<a_223><b_198><c_165>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_223><b_59><c_60>, <a_24><b_91><c_161>, <a_197><b_170><c_216>, <a_73><b_185><c_122>, <a_211><b_100><c_25>, <a_73><b_191><c_28>, <a_73><b_234><c_141>, <a_223><b_184><c_15>, <a_223><b_126><c_16>",
+    "output": "<a_73><b_174><c_0>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_3>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_223><b_80><c_0>, <a_223><b_80><c_3>, <a_223><b_80><c_101>, <a_223><b_80><c_4>",
+    "output": "<a_223><b_80><c_2>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_24><b_227><c_145>, <a_99><b_151><c_211>, <a_211><b_102><c_167>, <a_23><b_231><c_219>, <a_173><b_149><c_147>, <a_108><b_244><c_1>, <a_66><b_16><c_196>",
+    "output": "<a_67><b_152><c_11>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_165><b_59><c_69>\n",
+      "<a_107><b_90><c_68>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_173><b_209><c_251>, <a_202><b_218><c_58>, <a_71><b_19><c_91>, <a_107><b_90><c_68>, <a_210><b_156><c_39>, <a_210><b_156><c_39>, <a_107><b_93><c_0>, <a_228><b_0><c_1>",
+    "output": "<a_193><b_178><c_239>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_210><b_156><c_39>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_210><b_219><c_39>\n",
+      "<a_210><b_156><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_99><b_94><c_215>",
+    "output": "<a_17><b_118><c_23>\n",
+    "dedup": false,
+    "predict": [
+      "<a_165><b_59><c_28>\n",
+      "<a_165><b_59><c_0>\n",
+      "<a_165><b_59><c_20>\n",
+      "<a_165><b_107><c_28>\n",
+      "<a_165><b_59><c_4>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_42><b_110><c_12>, <a_36><b_186><c_16>, <a_228><b_162><c_222>, <a_36><b_200><c_165>, <a_30><b_7><c_88>, <a_223><b_184><c_15>, <a_223><b_126><c_7>, <a_107><b_90><c_50>, <a_223><b_198><c_34>",
+    "output": "<a_91><b_162><c_93>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_3>\n",
+      "<a_223><b_198><c_230>\n",
+      "<a_223><b_198><c_2>\n",
+      "<a_223><b_198><c_114>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_223><b_242><c_216>, <a_223><b_80><c_165>, <a_223><b_80><c_11>, <a_158><b_217><c_8>, <a_223><b_246><c_0>, <a_91><b_249><c_30>",
+    "output": "<a_223><b_80><c_159>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_3>\n",
+      "<a_223><b_198><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_67><b_244><c_160>, <a_228><b_198><c_25>, <a_197><b_26><c_166>, <a_180><b_15><c_221>",
+    "output": "<a_233><b_129><c_129>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_67><b_56><c_0>\n",
+      "<a_67><b_56><c_2>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_67><b_56><c_7>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_24><b_26><c_205>, <a_44><b_41><c_214>, <a_66><b_78><c_36>, <a_251><b_209><c_205>",
+    "output": "<a_180><b_128><c_50>\n",
+    "dedup": false,
+    "predict": [
+      "<a_210><b_156><c_39>\n",
+      "<a_210><b_219><c_39>\n",
+      "<a_210><b_156><c_0>\n",
+      "<a_210><b_219><c_9>\n",
+      "<a_24><b_31><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_91><b_219><c_15>, <a_158><b_6><c_139>, <a_91><b_212><c_140>, <a_206><b_20><c_124>",
+    "output": "<a_30><b_215><c_255>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_3>\n",
+      "<a_223><b_198><c_151>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_173><b_255><c_127>, <a_173><b_255><c_127>, <a_71><b_201><c_34>, <a_24><b_233><c_167>, <a_79><b_61><c_4>",
+    "output": "<a_68><b_194><c_228>\n",
+    "dedup": false,
+    "predict": [
+      "<a_173><b_174><c_196>\n",
+      "<a_173><b_174><c_0>\n",
+      "<a_173><b_174><c_3>\n",
+      "<a_173><b_219><c_3>\n",
+      "<a_173><b_174><c_144>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_73><b_137><c_160>, <a_107><b_90><c_50>, <a_67><b_49><c_9>, <a_165><b_214><c_252>",
+    "output": "<a_211><b_112><c_224>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_67><b_56><c_0>\n",
+      "<a_67><b_56><c_2>\n",
+      "<a_67><b_56><c_7>\n",
+      "<a_67><b_56><c_9>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_228><b_0><c_1>, <a_210><b_156><c_39>, <a_210><b_156><c_39>, <a_44><b_12><c_201>",
+    "output": "<a_66><b_16><c_196>\n",
+    "dedup": false,
+    "predict": [
+      "<a_210><b_156><c_39>\n",
+      "<a_210><b_219><c_39>\n",
+      "<a_210><b_156><c_10>\n",
+      "<a_210><b_219><c_0>\n",
+      "<a_210><b_219><c_10>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_24><b_234><c_255>, <a_165><b_52><c_74>, <a_109><b_250><c_31>, <a_165><b_210><c_108>",
+    "output": "<a_108><b_107><c_125>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_24><b_165><c_2>\n",
+      "<a_24><b_155><c_2>\n",
+      "<a_24><b_155><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_193><b_37><c_145>, <a_73><b_56><c_12>, <a_67><b_152><c_55>",
+    "output": "<a_223><b_187><c_18>\n",
+    "dedup": false,
+    "predict": [
+      "<a_67><b_56><c_0>\n",
+      "<a_67><b_56><c_9>\n",
+      "<a_67><b_56><c_2>\n",
+      "<a_67><b_56><c_7>\n",
+      "<a_67><b_56><c_31>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_165><b_219><c_10>, <a_42><b_112><c_143>, <a_73><b_224><c_218>, <a_228><b_45><c_149>",
+    "output": "<a_23><b_238><c_129>\n",
+    "dedup": false,
+    "predict": [
+      "<a_67><b_56><c_0>\n",
+      "<a_67><b_56><c_9>\n",
+      "<a_67><b_56><c_2>\n",
+      "<a_67><b_56><c_7>\n",
+      "<a_67><b_56><c_49>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_94><b_129><c_14>, <a_87><b_74><c_253>, <a_109><b_74><c_57>, <a_150><b_107><c_248>, <a_150><b_13><c_90>, <a_210><b_136><c_123>, <a_197><b_216><c_120>, <a_236><b_145><c_73>",
+    "output": "<a_107><b_111><c_32>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_210><b_156><c_39>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_210><b_156><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_224><b_35><c_179>, <a_108><b_245><c_2>, <a_202><b_160><c_184>, <a_173><b_23><c_0>, <a_193><b_42><c_1>, <a_193><b_76><c_102>, <a_206><b_145><c_160>, <a_211><b_84><c_116>, <a_173><b_255><c_127>, <a_173><b_255><c_127>",
+    "output": "<a_87><b_242><c_177>\n",
+    "dedup": false,
+    "predict": [
+      "<a_224><b_163><c_205>\n",
+      "<a_224><b_163><c_148>\n",
+      "<a_224><b_163><c_250>\n",
+      "<a_224><b_163><c_41>\n",
+      "<a_173><b_174><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_79><b_190><c_179>, <a_193><b_36><c_63>, <a_165><b_210><c_108>, <a_71><b_242><c_21>",
+    "output": "<a_17><b_220><c_1>\n",
+    "dedup": false,
+    "predict": [
+      "<a_165><b_59><c_69>\n",
+      "<a_165><b_59><c_0>\n",
+      "<a_165><b_59><c_28>\n",
+      "<a_17><b_120><c_0>\n",
+      "<a_165><b_59><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_173><b_98><c_193>, <a_202><b_118><c_74>, <a_159><b_169><c_154>, <a_15><b_138><c_46>",
+    "output": "<a_193><b_215><c_181>\n",
+    "dedup": false,
+    "predict": [
+      "<a_202><b_62><c_182>\n",
+      "<a_165><b_59><c_28>\n",
+      "<a_165><b_59><c_0>\n",
+      "<a_165><b_59><c_20>\n",
+      "<a_165><b_59><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_223><b_193><c_208>, <a_107><b_142><c_216>, <a_206><b_219><c_143>, <a_73><b_244><c_79>, <a_158><b_206><c_3>, <a_23><b_192><c_221>, <a_23><b_5><c_156>, <a_223><b_80><c_84>, <a_224><b_9><c_148>, <a_224><b_209><c_28>",
+    "output": "<a_223><b_184><c_0>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_2>\n",
+      "<a_223><b_198><c_230>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_210><b_156><c_215>, <a_210><b_156><c_39>, <a_210><b_156><c_39>",
+    "output": "<a_107><b_93><c_0>\n",
+    "dedup": false,
+    "predict": [
+      "<a_210><b_156><c_39>\n",
+      "<a_210><b_219><c_39>\n",
+      "<a_210><b_156><c_10>\n",
+      "<a_210><b_219><c_0>\n",
+      "<a_87><b_53><c_39>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_244><b_116><c_64>, <a_73><b_8><c_168>, <a_73><b_168><c_236>, <a_236><b_17><c_228>, <a_73><b_100><c_27>, <a_73><b_214><c_33>, <a_73><b_231><c_56>, <a_236><b_148><c_171>",
+    "output": "<a_67><b_152><c_55>\n",
+    "dedup": false,
+    "predict": [
+      "<a_73><b_56><c_0>\n",
+      "<a_73><b_224><c_0>\n",
+      "<a_73><b_56><c_20>\n",
+      "<a_73><b_56><c_31>\n",
+      "<a_73><b_123><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_109><b_231><c_156>, <a_223><b_80><c_101>",
+    "output": "<a_223><b_80><c_3>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_2>\n",
+      "<a_223><b_198><c_230>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_150><b_150><c_178>, <a_71><b_188><c_205>, <a_71><b_201><c_34>, <a_202><b_198><c_76>",
+    "output": "<a_107><b_35><c_90>\n",
+    "dedup": false,
+    "predict": [
+      "<a_210><b_156><c_39>\n",
+      "<a_210><b_219><c_39>\n",
+      "<a_210><b_156><c_10>\n",
+      "<a_202><b_198><c_182>\n",
+      "<a_202><b_198><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_79><b_114><c_10>, <a_197><b_159><c_82>, <a_197><b_159><c_82>, <a_42><b_225><c_133>",
+    "output": "<a_210><b_239><c_121>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_244><b_59><c_3>\n",
+      "<a_173><b_174><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_24><b_132><c_34>, <a_42><b_74><c_200>, <a_67><b_185><c_54>, <a_158><b_68><c_148>",
+    "output": "<a_202><b_13><c_5>\n",
+    "dedup": false,
+    "predict": [
+      "<a_17><b_93><c_0>\n",
+      "<a_24><b_90><c_0>\n",
+      "<a_17><b_120><c_9>\n",
+      "<a_17><b_120><c_1>\n",
+      "<a_193><b_43><c_234>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_223><b_80><c_0>, <a_223><b_80><c_23>, <a_223><b_80><c_158>",
+    "output": "<a_223><b_80><c_4>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_180><b_248><c_208>, <a_165><b_59><c_69>, <a_165><b_21><c_82>, <a_202><b_52><c_97>, <a_202><b_170><c_66>",
+    "output": "<a_193><b_240><c_7>\n",
+    "dedup": false,
+    "predict": [
+      "<a_202><b_198><c_182>\n",
+      "<a_202><b_62><c_182>\n",
+      "<a_202><b_198><c_0>\n",
+      "<a_202><b_198><c_218>\n",
+      "<a_202><b_52><c_182>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_210><b_12><c_10>, <a_210><b_12><c_10>, <a_71><b_142><c_60>, <a_202><b_10><c_78>, <a_36><b_236><c_163>, <a_68><b_121><c_203>, <a_66><b_251><c_227>, <a_107><b_68><c_182>",
+    "output": "<a_79><b_137><c_124>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_107><b_90><c_68>\n",
+      "<a_202><b_52><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_30><b_127><c_195>, <a_236><b_173><c_68>, <a_73><b_36><c_154>, <a_202><b_40><c_109>, <a_30><b_127><c_195>",
+    "output": "<a_158><b_6><c_139>\n",
+    "dedup": false,
+    "predict": [
+      "<a_73><b_56><c_9>\n",
+      "<a_73><b_56><c_236>\n",
+      "<a_73><b_123><c_0>\n",
+      "<a_73><b_56><c_142>\n",
+      "<a_73><b_231><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_173><b_194><c_0>, <a_173><b_119><c_249>, <a_17><b_14><c_32>, <a_67><b_114><c_92>, <a_30><b_43><c_249>, <a_224><b_186><c_87>, <a_224><b_163><c_205>, <a_193><b_69><c_243>",
+    "output": "<a_236><b_39><c_136>\n",
+    "dedup": false,
+    "predict": [
+      "<a_224><b_47><c_234>\n",
+      "<a_224><b_146><c_148>\n",
+      "<a_224><b_146><c_205>\n",
+      "<a_224><b_146><c_207>\n",
+      "<a_224><b_146><c_41>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_223><b_80><c_165>, <a_223><b_80><c_159>, <a_223><b_80><c_23>, <a_223><b_80><c_84>",
+    "output": "<a_223><b_246><c_0>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_3>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_202><b_175><c_175>, <a_17><b_165><c_187>, <a_165><b_59><c_20>, <a_87><b_37><c_190>, <a_228><b_113><c_68>, <a_68><b_98><c_239>, <a_44><b_122><c_52>, <a_202><b_100><c_73>, <a_44><b_71><c_57>, <a_165><b_210><c_108>",
+    "output": "<a_87><b_132><c_204>\n",
+    "dedup": false,
+    "predict": [
+      "<a_202><b_198><c_0>\n",
+      "<a_202><b_52><c_0>\n",
+      "<a_202><b_198><c_218>\n",
+      "<a_202><b_52><c_218>\n",
+      "<a_202><b_198><c_5>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_170><b_49><c_43>, <a_44><b_236><c_218>, <a_228><b_113><c_68>",
+    "output": "<a_107><b_93><c_0>\n",
+    "dedup": false,
+    "predict": [
+      "<a_228><b_45><c_0>\n",
+      "<a_44><b_9><c_0>\n",
+      "<a_228><b_187><c_0>\n",
+      "<a_44><b_9><c_168>\n",
+      "<a_228><b_45><c_11>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_224><b_163><c_151>, <a_73><b_37><c_3>, <a_211><b_68><c_182>, <a_17><b_14><c_32>, <a_30><b_65><c_86>, <a_251><b_228><c_19>, <a_73><b_100><c_205>, <a_108><b_49><c_141>, <a_197><b_200><c_115>",
+    "output": "<a_224><b_230><c_193>\n",
+    "dedup": false,
+    "predict": [
+      "<a_251><b_198><c_9>\n",
+      "<a_251><b_198><c_0>\n",
+      "<a_251><b_198><c_114>\n",
+      "<a_251><b_198><c_176>\n",
+      "<a_251><b_198><c_7>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_228><b_194><c_71>, <a_91><b_96><c_90>, <a_158><b_72><c_219>, <a_158><b_72><c_191>, <a_223><b_201><c_101>",
+    "output": "<a_99><b_13><c_36>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_2>\n",
+      "<a_223><b_198><c_230>\n",
+      "<a_223><b_198><c_223>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_236><b_116><c_203>, <a_165><b_59><c_69>, <a_79><b_103><c_4>, <a_71><b_39><c_69>",
+    "output": "<a_30><b_6><c_120>\n",
+    "dedup": false,
+    "predict": [
+      "<a_67><b_56><c_0>\n",
+      "<a_67><b_56><c_9>\n",
+      "<a_67><b_56><c_2>\n",
+      "<a_67><b_56><c_7>\n",
+      "<a_67><b_56><c_20>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_52><b_209><c_125>, <a_223><b_159><c_2>, <a_223><b_159><c_132>, <a_223><b_30><c_177>, <a_224><b_176><c_243>, <a_224><b_125><c_131>, <a_158><b_245><c_180>, <a_224><b_208><c_205>",
+    "output": "<a_223><b_126><c_20>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_3>\n",
+      "<a_223><b_198><c_230>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_87><b_77><c_76>, <a_109><b_238><c_121>, <a_202><b_52><c_97>, <a_224><b_158><c_71>, <a_108><b_92><c_217>, <a_193><b_37><c_150>, <a_202><b_218><c_58>, <a_71><b_242><c_21>, <a_251><b_167><c_239>, <a_202><b_118><c_74>",
+    "output": "<a_206><b_36><c_144>\n",
+    "dedup": false,
+    "predict": [
+      "<a_202><b_198><c_182>\n",
+      "<a_202><b_198><c_0>\n",
+      "<a_202><b_62><c_182>\n",
+      "<a_202><b_198><c_236>\n",
+      "<a_202><b_198><c_78>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_202><b_80><c_182>, <a_202><b_52><c_151>, <a_197><b_200><c_115>, <a_206><b_62><c_23>, <a_197><b_204><c_0>, <a_173><b_201><c_145>, <a_206><b_62><c_3>",
+    "output": "<a_173><b_86><c_176>\n",
+    "dedup": false,
+    "predict": [
+      "<a_202><b_198><c_182>\n",
+      "<a_202><b_198><c_0>\n",
+      "<a_202><b_198><c_218>\n",
+      "<a_165><b_59><c_28>\n",
+      "<a_165><b_59><c_20>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_210><b_90><c_184>, <a_229><b_30><c_19>, <a_94><b_69><c_3>",
+    "output": "<a_107><b_35><c_187>\n",
+    "dedup": false,
+    "predict": [
+      "<a_210><b_156><c_39>\n",
+      "<a_210><b_219><c_39>\n",
+      "<a_210><b_156><c_10>\n",
+      "<a_94><b_166><c_31>\n",
+      "<a_210><b_219><c_0>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_158><b_66><c_101>, <a_223><b_78><c_126>, <a_223><b_198><c_167>, <a_223><b_198><c_5>, <a_15><b_103><c_136>, <a_107><b_35><c_141>, <a_223><b_198><c_114>",
+    "output": "<a_158><b_101><c_223>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_3>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_230>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_67><b_185><c_54>, <a_36><b_174><c_204>, <a_197><b_233><c_1>, <a_150><b_132><c_11>, <a_104><b_52><c_119>",
+    "output": "<a_36><b_235><c_249>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_67><b_56><c_0>\n",
+      "<a_107><b_90><c_68>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_104><b_251><c_25>, <a_193><b_19><c_2>, <a_165><b_219><c_10>, <a_87><b_249><c_104>",
+    "output": "<a_87><b_222><c_159>\n",
+    "dedup": false,
+    "predict": [
+      "<a_193><b_43><c_133>\n",
+      "<a_17><b_120><c_0>\n",
+      "<a_193><b_43><c_234>\n",
+      "<a_193><b_33><c_133>\n",
+      "<a_17><b_120><c_1>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_73><b_108><c_47>, <a_91><b_30><c_173>, <a_158><b_119><c_120>, <a_223><b_80><c_3>, <a_223><b_198><c_36>, <a_223><b_126><c_0>",
+    "output": "<a_223><b_217><c_151>\n",
+    "dedup": false,
+    "predict": [
+      "<a_223><b_198><c_176>\n",
+      "<a_223><b_198><c_9>\n",
+      "<a_223><b_198><c_151>\n",
+      "<a_223><b_198><c_0>\n",
+      "<a_223><b_198><c_2>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_68><b_151><c_77>, <a_193><b_37><c_133>, <a_193><b_37><c_133>, <a_180><b_186><c_4>, <a_193><b_110><c_45>",
+    "output": "<a_42><b_87><c_11>\n",
+    "dedup": false,
+    "predict": [
+      "<a_193><b_5><c_2>\n",
+      "<a_193><b_37><c_234>\n",
+      "<a_193><b_5><c_150>\n",
+      "<a_193><b_33><c_2>\n",
+      "<a_193><b_196><c_133>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_67><b_162><c_49>, <a_108><b_86><c_226>, <a_236><b_251><c_159>, <a_108><b_114><c_177>",
+    "output": "<a_108><b_1><c_2>\n",
+    "dedup": false,
+    "predict": [
+      "<a_67><b_56><c_0>\n",
+      "<a_67><b_56><c_2>\n",
+      "<a_67><b_56><c_9>\n",
+      "<a_67><b_56><c_7>\n",
+      "<a_67><b_56><c_31>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_17><b_33><c_172>, <a_79><b_24><c_40>, <a_211><b_100><c_25>, <a_104><b_186><c_66>, <a_42><b_110><c_12>",
+    "output": "<a_42><b_110><c_0>\n",
+    "dedup": false,
+    "predict": [
+      "<a_107><b_93><c_0>\n",
+      "<a_107><b_90><c_0>\n",
+      "<a_107><b_93><c_68>\n",
+      "<a_17><b_198><c_0>\n",
+      "<a_107><b_90><c_68>\n"
+    ]
+  },
+  {
+    "input": "Can you predict the next possible item the user may expect, given the following chronological interaction history: <a_173><b_27><c_142>, <a_67><b_133><c_0>, <a_67><b_133><c_6>, <a_71><b_242><c_21>, <a_67><b_108><c_30>, <a_180><b_15><c_221>, <a_202><b_62><c_182>, <a_202><b_62><c_182>, <a_24><b_57><c_95>, <a_24><b_9><c_4>",
+    "output": "<a_224><b_104><c_43>\n",
+    "dedup": false,
+    "predict": [
+      "<a_67><b_56><c_0>\n",
+      "<a_67><b_56><c_2>\n",
+      "<a_202><b_198><c_182>\n",
+      "<a_202><b_198><c_218>\n",
+      "<a_67><b_56><c_31>\n"
+    ]
+  }
+]
